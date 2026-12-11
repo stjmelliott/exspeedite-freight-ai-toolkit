@@ -1,5 +1,6 @@
 # EXSPEEDITE Open-Source Freight & AI Toolkit
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/stjmelliott/exspeedite-freight-ai-toolkit/blob/main/examples/exspeedite-freight-ai-live-quickstart.ipynb)
 [![Built by EXSPEEDITE](https://img.shields.io/badge/Built%20by-EXSPEEDITE%20(Since%202008)-0f172a.svg)](https://exspeedite.com)
 [![License: MIT & CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%7C%20CC--BY--4.0-10b981.svg)](https://opensource.org/licenses/MIT)
 [![Zero Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-38bdf8.svg)](https://exspeedite.com/developers)
