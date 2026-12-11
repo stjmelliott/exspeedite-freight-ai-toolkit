@@ -46,3 +46,24 @@ Zero-dependency, deterministic ES Modules and open reference datasets built by *
 - **Founder & Transportation Systems Architect:** Scott Elliott
 - **Corporate Relationship:** Exspeedite is a Strong Tower company (part of the same company as Strong Tower Consulting, LLC).
 - **Contact:** `support@exspeedite.com` · `info@exspeedite.com` · `+1-763-244-1373`
+
+---
+
+## Full EXSPEEDITE Open-Source & Agentic Web Ecosystem
+
+### 10 Standalone Public GitHub Repositories
+1. [`stjmelliott/exspeedite-freight-ai-toolkit`](https://github.com/stjmelliott/exspeedite-freight-ai-toolkit) — Unified 8-package freight & AI toolkit + [1-Click Google Colab Notebook](https://colab.research.google.com/github/stjmelliott/exspeedite-freight-ai-toolkit/blob/main/examples/exspeedite-freight-ai-live-quickstart.ipynb)
+2. [`stjmelliott/exspeedite-freight-mcp`](https://github.com/stjmelliott/exspeedite-freight-mcp) — Standalone MCP v1.5.0 server (24 tools, Dockerfile, Smithery, Glama, 132.7 ms latency benchmark, multi-framework cookbook)
+3. [`stjmelliott/edi-x12-freight-corpus`](https://github.com/stjmelliott/edi-x12-freight-corpus) — ANSI ASC X12 `204`/`990`/`214`/`210`/`997`/`322` parser + 6 validated sample payloads (`CITATION.cff`)
+4. [`stjmelliott/exspeedite-agent-skills`](https://github.com/stjmelliott/exspeedite-agent-skills) — 8 SHA-256 verified Open Agent Skills (`SKILL.md`) + `index.json`
+5. [`stjmelliott/us-canada-border-gateways-dataset`](https://github.com/stjmelliott/us-canada-border-gateways-dataset) — 16 U.S.–Canada crossings & ocean/rail ports (CC-BY-4.0, `CITATION.cff`)
+6. [`stjmelliott/carrier-fraud-shield-scorer`](https://github.com/stjmelliott/carrier-fraud-shield-scorer) — 0–100 double-brokering & 10-point FMCSA compliance engine (`CITATION.cff`)
+7. [`stjmelliott/freight-ifta-calculator`](https://github.com/stjmelliott/freight-ifta-calculator) — 58-jurisdiction U.S.–Canada IFTA quarterly fuel tax engine (`CITATION.cff`)
+8. [`stjmelliott/freight-scale-ticket-engine`](https://github.com/stjmelliott/freight-scale-ticket-engine) — USDA Grain/Aggregates/Liquids/Scrap unit-weight rating with Dockage Protection (`CITATION.cff`)
+9. [`stjmelliott/freight-margin-detention-shield`](https://github.com/stjmelliott/freight-margin-detention-shield) — Pre-billing margin floor guard & 6-step CheckPoint GPS Detention Proof (`CITATION.cff`)
+10. [`stjmelliott/tms-voice-policy-gate`](https://github.com/stjmelliott/tms-voice-policy-gate) — 3-Lock Opt-In, Office/Driver/Mechanic portal isolation & Risk Tiers 0–3 governance (`CITATION.cff`)
+
+### Live Hubs, Registries & 5 Public Gists
+- **Flagship Hubs:** [Brand Hub](https://exspeedite.com/brand-hub) · [Interactive API Playground](https://exspeedite.com/api-playground) · [10 Embeddable Shadow DOM Widgets](https://exspeedite.com/widget-gallery) · [Live Protocol Status](https://exspeedite.com/protocol-status) · [What's New (Dec 2026)](https://exspeedite.com/whats-new)
+- **External Registry Proofs:** [Green-Badge A2A Registry Record](https://a2aregistry.org/api/agents/0a5aee42-96d9-496c-b826-8fd01d9b9247) · [APIs.guru OpenAPI Directory #5159](https://github.com/APIs-guru/openapi-directory/issues/5159)
+- **5 Public GitHub Gists:** [MCP/A2A/NLWeb Quick-Start](https://gist.github.com/stjmelliott/39a3a5ba5e4d59fc374feb1c4831cf05) · [Zero-Dependency JS Snippets](https://gist.github.com/stjmelliott/46c07c6f1b3f5126773064f95a3a54c4) · [Multi-Framework Agent Cookbook](https://gist.github.com/stjmelliott/6144db605b708fcd01f99ac19e0053da) · [10-Repo & Core 11.0.8 Index](https://gist.github.com/stjmelliott/db1e8a083f5ed42b115abcb02e61cf0f) · [10 Embeddable Freight Widgets](https://gist.github.com/stjmelliott/4452479d56aa77e04954993e4bc1f57b)
