@@ -1,0 +1,63 @@
+{
+  "name": "@exspeedite/freight-edi-x12-parser",
+  "version": "1.0.0",
+  "description": "Zero-dependency, browser- and Node 18+-compatible ANSI ASC X12 freight EDI parser & validator for motor carrier and intermodal transaction sets (204, 990, 214, 210, 997, 322).",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./codes": {
+      "types": "./types/index.d.ts",
+      "import": "./src/codes.js"
+    }
+  },
+  "files": [
+    "src/",
+    "types/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "edi",
+    "x12",
+    "ansi-x12",
+    "freight-edi",
+    "edi-204",
+    "edi-990",
+    "edi-214",
+    "edi-210",
+    "edi-997",
+    "edi-322",
+    "freight",
+    "logistics",
+    "tms",
+    "trucking",
+    "drayage",
+    "intermodal",
+    "parser",
+    "validator",
+    "zero-dependency",
+    "exspeedite"
+  ],
+  "author": "Exspeedite LLC <support@exspeedite.com> (https://exspeedite.com/)",
+  "license": "MIT",
+  "homepage": "https://exspeedite.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/freight-edi-x12-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stjmelliott/freight-edi-x12-parser/issues",
+    "email": "support@exspeedite.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

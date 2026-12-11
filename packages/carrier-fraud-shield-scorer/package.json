@@ -1,0 +1,49 @@
+{
+  "name": "@exspeedite/carrier-fraud-shield-scorer",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic 0-100 Carrier Onboarding Fraud Shield and 10-point FMCSA/COI/NOA compliance scoring engine for freight brokers and motor carriers.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "freight",
+    "trucking",
+    "carrier-onboarding",
+    "freight-fraud",
+    "double-brokering",
+    "coi-verification",
+    "fmcsa",
+    "factoring-noa",
+    "brokerage",
+    "logistics",
+    "tms",
+    "compliance",
+    "zero-dependency",
+    "exspeedite"
+  ],
+  "author": "Exspeedite LLC <support@exspeedite.com> (https://exspeedite.com/)",
+  "license": "MIT",
+  "homepage": "https://exspeedite.com/carrier-fraud-shield-zero-login-onboarding",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/exspeedite-carrier-fraud-shield-scorer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stjmelliott/exspeedite-carrier-fraud-shield-scorer/issues",
+    "email": "support@exspeedite.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

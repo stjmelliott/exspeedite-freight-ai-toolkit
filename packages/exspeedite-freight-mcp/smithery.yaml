@@ -1,0 +1,16 @@
+runtime: "container"
+build:
+  dockerfile: "Dockerfile"
+  dockerBuildPath: "."
+startCommand:
+  type: "http"
+configSchema:
+  type: "object"
+  required: []
+  properties:
+    EXSPEEDITE_MCP_ENDPOINT:
+      type: "string"
+      default: "https://exspeedite.com/mcp"
+      description: "Public zero-secret EXSPEEDITE Streamable HTTP MCP endpoint."
+exampleConfig:
+  EXSPEEDITE_MCP_ENDPOINT: "https://exspeedite.com/mcp"

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.exspeedite/freight-tools",
+  "title": "EXSPEEDITE Freight & TMS AI Intelligence MCP Server",
+  "description": "Read-only North America freight AI MCP: FMCSA, X12 EDI, scale tickets, fraud shield & TMS voice.",
+  "version": "1.5.0",
+  "websiteUrl": "https://exspeedite.com/exspeedite-ai-suite-2026",
+  "repository": {
+    "url": "https://github.com/stjmelliott/exspeedite-freight-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://exspeedite.com/assets/img/logo-exspeedite-lg.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@exspeedite/freight-mcp-server",
+      "version": "1.5.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://exspeedite.com/mcp"
+    }
+  ]
+}

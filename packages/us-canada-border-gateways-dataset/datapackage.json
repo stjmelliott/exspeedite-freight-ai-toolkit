@@ -1,0 +1,115 @@
+{
+  "profile": "data-package",
+  "name": "us-canada-border-gateways-2026",
+  "title": "2026 U.S.–Canada Commercial Border Crossings & Canadian Ocean-Rail Gateways Reference Index",
+  "version": "2026.12.0",
+  "created": "2026-12-06T00:00:00Z",
+  "homepage": "https://exspeedite.com/us-canada-border-gateways-directory",
+  "description": "CC-BY-4.0 open logistics reference dataset cataloging 16 major North American cross-border freight gateways: 12 commercial U.S.–Canada highway truck crossings and 4 major Canadian ocean-rail intermodal ports (Vancouver, Montreal, Prince Rupert, Halifax), complete with official CBP Schedule D port codes, CBSA commercial office codes, UN/LOCODEs, bridge/port authorities, highway corridors, ACE/ACI eManifest requirements, FAST/NEXUS lane indicators, CN/CPKC/BNSF rail operators, and freight profiles. Zero synthetic volume counts.",
+  "keywords": [
+    "us-canada-border",
+    "freight-logistics",
+    "trucking",
+    "cbp-port-codes",
+    "cbsa-port-codes",
+    "ace-emanifest",
+    "aci-emanifest",
+    "intermodal-ports",
+    "canadian-ports",
+    "transportation-management-system",
+    "open-freight-data",
+    "cc-by-4.0"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Exspeedite Research (Exspeedite LLC)",
+      "role": "publisher",
+      "email": "support@exspeedite.com",
+      "path": "https://exspeedite.com/"
+    },
+    {
+      "title": "Scott Elliott, Transportation Systems Architect",
+      "role": "author",
+      "path": "https://exspeedite.com/about"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Customs and Border Protection (CBP) Schedule D Port Codes & Northern Border Commercial Operations",
+      "path": "https://www.cbp.gov/"
+    },
+    {
+      "title": "Canada Border Services Agency (CBSA) Commercial Office Codes & ACI eManifest Documentation",
+      "path": "https://www.cbsa-asfc.gc.ca/"
+    },
+    {
+      "title": "UNECE UN/LOCODE Trade and Transport Location Registry",
+      "path": "https://unece.org/trade/cefact/unlocode-code-list-country-and-territory"
+    }
+  ],
+  "resources": [
+    {
+      "name": "us-canada-border-gateways-2026-csv",
+      "title": "2026 U.S.–Canada Border Gateways & Canadian Ocean-Rail Ports (CSV)",
+      "profile": "tabular-data-resource",
+      "path": "us-canada-border-gateways-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 12602,
+      "hash": "sha256:316b0d9673575584bf8adc646516038581bb4ecdd411d1deff9dcea4057ed5e2",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "header": true
+      },
+      "schema": {
+        "primaryKey": "gateway_id",
+        "fields": [
+          { "name": "gateway_id", "type": "string", "description": "Unique EXSPEEDITE gateway identifier (USCA-01..USCA-12 for land crossings; CAPORT-13..CAPORT-16 for Canadian ocean/rail ports)." },
+          { "name": "rank_order", "type": "integer", "description": "Reference ordering index (1 to 16)." },
+          { "name": "gateway_type", "type": "string", "description": "Classification: 'Land Border Crossing' or 'Canadian Ocean & Rail Intermodal Gateway'." },
+          { "name": "name", "type": "string", "description": "Primary commercial gateway name (U.S.–Canada city pair or Canadian port name)." },
+          { "name": "crossing_infrastructure", "type": "string", "description": "Bridge, commercial land port complex, or container terminal infrastructure." },
+          { "name": "us_location", "type": "string", "description": "U.S. border municipality or U.S. hinterland corridor served." },
+          { "name": "us_state", "type": "string", "description": "2-letter U.S. state postal abbreviation (or 'N/A' for Canadian maritime ports)." },
+          { "name": "ca_location", "type": "string", "description": "Canadian border municipality or maritime port city." },
+          { "name": "ca_province", "type": "string", "description": "2-letter Canadian province code (AB, BC, MB, NB, NS, ON, QC, SK)." },
+          { "name": "cbp_port_code", "type": "string", "description": "Official 4-digit U.S. CBP Schedule D port code (or 'N/A' for Canadian ocean gateways)." },
+          { "name": "cbsa_port_code", "type": "string", "description": "Official 4-digit CBSA commercial port of entry / customs office code." },
+          { "name": "un_locode", "type": "string", "description": "UN/LOCODE trade & transport location code(s)." },
+          { "name": "port_or_bridge_authority", "type": "string", "description": "Operating public port authority, bridge commission, or federal border agency." },
+          { "name": "highway_corridor", "type": "string", "description": "Connecting U.S. Interstate / Highway and Canadian Provincial / Autoroute corridors." },
+          { "name": "ace_emanifest_required", "type": "boolean", "description": "Whether U.S. CBP ACE eManifest truck filing applies directly at the gateway." },
+          { "name": "aci_emanifest_required", "type": "boolean", "description": "Whether Canadian CBSA ACI eManifest commercial advance cargo filing applies." },
+          { "name": "fast_commercial_lane", "type": "string", "description": "FAST commercial lane infrastructure availability or marine terminal appointment system." },
+          { "name": "nexus_passenger_lane", "type": "boolean", "description": "Whether NEXUS trusted-traveler passenger lane infrastructure exists at the crossing complex." },
+          { "name": "rail_intermodal_operators", "type": "string", "description": "Semicolon-delimited Class I / regional rail operators serving the corridor or port (CN, CPKC, BNSF, CSX, Norfolk Southern)." },
+          { "name": "primary_freight_profiles", "type": "string", "description": "Semicolon-delimited dominant commercial freight segments moving through the gateway." },
+          { "name": "exspeedite_hub_url", "type": "string", "format": "uri", "description": "Canonical EXSPEEDITE TMS corridor or intermodal operational guide URL." },
+          { "name": "corridor_hub_url", "type": "string", "format": "uri", "description": "Companion EXSPEEDITE compliance or corridor architecture guide URL." },
+          { "name": "calculator_url", "type": "string", "format": "uri", "description": "Companion EXSPEEDITE interactive client-side calculator URL (Cross-Border FX or Canada–U.S. IFTA)." }
+        ]
+      }
+    },
+    {
+      "name": "us-canada-border-gateways-2026-json",
+      "title": "2026 U.S.–Canada Border Gateways & Canadian Ocean-Rail Ports (Structured JSON)",
+      "profile": "data-resource",
+      "path": "us-canada-border-gateways-2026.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 24533,
+      "hash": "sha256:dd6e27872248074151a0ebf8a1acaccc4ae40dcdf7fbbac85ba03adaa7a56061",
+      "description": "Structured JSON edition including dataset metadata, publisher provenance, summary counts, and typed arrays for railIntermodalOperators and primaryFreightProfiles."
+    }
+  ]
+}

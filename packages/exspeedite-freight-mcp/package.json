@@ -1,0 +1,75 @@
+{
+  "name": "@exspeedite/freight-mcp-server",
+  "version": "1.5.0",
+  "description": "Zero-secret, read-only Model Context Protocol (MCP) server v1.5.0 with 24 North America freight & EXSPEEDITE AI 2026 tools, 6 reusable analyst prompts, and 6 grounding resources: Scale Ticket Vision OCR unit-weight rating (USDA Grain/Aggregates/Liquids/Scrap + Dockage Protection + DOT >80k advisory), EXSPEEDITE Voice OS 3-Lock & Tier 0-3 policy evaluator, Pre-Billing Margin & CheckPoint Detention Shield auditor, Carrier Onboarding v2 0-100 AI Fraud Shield scorer, FMCSA SAFER lookup, ANSI ASC X12 EDI 204/990/214/210/997/322 decoding, EDI VAN savings, CheckPoint check-call savings, reefer recovery, intermodal LFD & street-turn savings, ELD/TMS TCO, broker margin, 6-pillar readiness, LTL density & NMFC brackets, U.S.-Canada IFTA/FX/16-gateway lookup, and diesel FSC calculators.",
+  "mcpName": "com.exspeedite/freight-tools",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/tools.js"
+  },
+  "bin": {
+    "exspeedite-freight-mcp": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "server.json",
+    "glama.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./src/index.js",
+    "test": "node ./src/index.js --self-test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "freight",
+    "tms",
+    "logistics",
+    "trucking",
+    "fmcsa",
+    "edi",
+    "x12",
+    "edi-204",
+    "edi-214",
+    "edi-210",
+    "drayage",
+    "intermodal",
+    "street-turn",
+    "brokerage",
+    "tco",
+    "ltl",
+    "nmfc",
+    "canada-trucking",
+    "cross-border",
+    "ifta",
+    "reefer",
+    "edi-van",
+    "checkpoint",
+    "scale-ticket",
+    "dockage-protection",
+    "voice-os",
+    "carrier-fraud-shield",
+    "pre-billing-margin-shield",
+    "webmcp",
+    "mcp-prompts",
+    "exspeedite"
+  ],
+  "author": "Exspeedite LLC <support@exspeedite.com> (https://exspeedite.com/)",
+  "license": "MIT",
+  "homepage": "https://exspeedite.com/exspeedite-ai-suite-2026",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/exspeedite-freight-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stjmelliott/exspeedite-freight-mcp/issues",
+    "email": "support@exspeedite.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
