@@ -1,3 +1,5 @@
+![EXSPEEDITE Open-Source Freight & AI Toolkit](https://exspeedite.com/assets/brand-blast/github-banner-freight-ai-toolkit-1280x640.png)
+
 # EXSPEEDITE Open-Source Freight & AI Toolkit
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/stjmelliott/exspeedite-freight-ai-toolkit/blob/main/examples/exspeedite-freight-ai-live-quickstart.ipynb)
